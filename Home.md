@@ -27,3 +27,8 @@ Welcome to the laravel-admin wiki!
 ### 报表导出
 使用excel报表导出,需要引入第三方库.请参考文档安装.
 [Laravel-Excel](https://github.com/Maatwebsite/Laravel-Excel)
+
+使用chunk查询,支持大数据导出.原库只支持csv,并且是把所有要导出的数据读取到内存中.支持导出的数据量小.
+使用上继承`ExcelExporter`实现customData,用来自定义处理数据.
+
+但是当数据量太大的时候,会超时,还需要设置nginx和php.建议当数据量太大的时候,直接进入后台任务导出报表,导出成功后通知用户下载.
