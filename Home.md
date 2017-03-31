@@ -14,6 +14,16 @@ Welcome to the laravel-admin wiki!
 `composer require encore/laravel-admin:dev-custom/1.4`
 即可引入.
 
+* 文件系统配置
+```
+        'admin' => [
+            'driver' => 'local',
+            'root' => storage_path('app/public'),
+            'url' => env('APP_ URL').'/storage',
+            'visibility' => 'public',
+        ],
+```
+
 ## 使用
 之后库的使用文档大部分可以参考[原库文档](http://z-song.github.io/laravel-admin/#/zh/installation.md)
 
