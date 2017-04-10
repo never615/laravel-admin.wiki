@@ -27,6 +27,12 @@ Welcome to the laravel-admin wiki!
 ## 使用
 之后库的使用文档大部分可以参考[原库文档](http://z-song.github.io/laravel-admin/#/zh/installation.md)
 
+如果要使用大数据报表导出,还需执行:
+```
+php artisan queue:failed-table
+php artisan migrate
+```
+
 在原库的基础上增加了如下功能:(这些功能都可选择是否使用)
 * 自动校验权限
 * 自动根据账户用户的权限生成菜单
