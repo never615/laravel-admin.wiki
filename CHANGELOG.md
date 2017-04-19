@@ -1,5 +1,5 @@
 ## Version 1.4.1.5
-_2017-04-21_
+_2017-04-23_
 * 修改所有controller继承AdminCommonController
 * AdminCommonController中所有的表格和表单自动处理subject_id字段
 * AdminCommonController处理dynamicData,用来查询不同的数据范围
