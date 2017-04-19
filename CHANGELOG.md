@@ -1,3 +1,7 @@
+## Version 1.4.1.5
+_2017-04-21_
+* 修改所有controller继承AdminCommonController
+
 ## Version 1.4.1.4
 _2017-04-16_
 * 引入layer对话框库,升级报表导出相关代码
