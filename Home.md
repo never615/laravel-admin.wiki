@@ -24,27 +24,6 @@ Welcome to the laravel-admin wiki!
         ],
 ```
 
-安装 `php artisan wechat:install`
-
-
-单独运行数据填充:
-`php artisan db:seed --class="\Encore\Admin\Seeder\AdminTablesSeeder"`
-
-### 配置数据库
-```
-        'wechat_public'=>[
-            'driver' => 'pgsql',
-            'host' => env('DB_HOST', '127.0.0.1'),
-            'port' => env('DB_PORT', '5432'),
-            'database' => env('WECAHT_DB_DATABASE', 'forge'),
-            'username' => env('DB_USERNAME', 'forge'),
-            'password' => env('DB_PASSWORD', ''),
-            'charset' => 'utf8',
-            'prefix' => '',
-            'schema' => 'public',
-            'sslmode' => 'prefer',
-        ]
-```
 
 ## 使用
 之后库的使用文档大部分可以参考[原库文档](http://z-song.github.io/laravel-admin/#/zh/installation.md)
