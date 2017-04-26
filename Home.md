@@ -24,6 +24,9 @@ Welcome to the laravel-admin wiki!
         ],
 ```
 
+单独运行数据填充:
+`php artisan db:seed --class="\Encore\Admin\Seeder\AdminTablesSeeder"`
+
 ## 使用
 之后库的使用文档大部分可以参考[原库文档](http://z-song.github.io/laravel-admin/#/zh/installation.md)
 
@@ -48,5 +51,6 @@ php artisan migrate
 #### 大数据报表导出
 使用队列任务,后台导出到服务器,然后通知用户下载.
 导出带bom的utf-8格式的csv文件.
+
 
 
